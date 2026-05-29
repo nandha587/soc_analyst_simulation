@@ -1,0 +1,4 @@
+faker==33.1.0
+streamlit==1.41.1
+pandas==2.2.3
+requests==2.32.3
